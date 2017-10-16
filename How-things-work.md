@@ -1,0 +1,1 @@
+![](file:///C:/Users/OKAN06/Downloads/CCF16102017.pdf)
